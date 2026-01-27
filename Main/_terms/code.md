@@ -1,0 +1,163 @@
+---
+title: "Code"
+tags: [terme]
+aliases:
+  - "Code"
+---
+
+# Code
+
+## Définition (synthèse auto)
+
+- **Loi sur la protection des renseignements personnels dans le secteur privé** **Charte des droits et libertés de la personne** **Code civil du Québec**
+- ## Les catégories de comptes **Les comptes du grand Livre sont désignés par des codes.** On établit les **codes (numéros de comptes)** en tenant compte des besoins, de la taille et de la nature de l’entreprise.
+- Une entreprise de petite taille devrait utiliser des codes très simples, par exemple des numéros à quatre chiffres selon leur catégorie.
+- **_Cet exemple n’est pas lié au tableau de l’autre exemple qui suit._** ## Autre exemple de plan comptable (Représente le plan comptable d’une autre entreprise ayant choisi des codes différents selon la nature des services offerts).
+
+## Où ce terme apparaît
+
+- [[01_Administration_EntrepriseRBQ/Emploi/Charte des droits et libertés de la personne]]
+- [[01_Administration_EntrepriseRBQ/Gestion_Financière/Plan comptable]]
+- [[01_Administration_EntrepriseRBQ/Législation et règlementation/Code civil du Québec]]
+- [[01_Administration_EntrepriseRBQ/Législation et règlementation/Hypothèque légale de la construction]]
+- [[01_Administration_EntrepriseRBQ/Législation et règlementation/La Régie du bâtiment du Québec]]
+- [[01_Administration_EntrepriseRBQ/Législation et règlementation/Obligations légales de l’entrepreneur]]
+- [[01_Administration_EntrepriseRBQ/Management/Contrats]]
+- [[01_Administration_EntrepriseRBQ/Régime de relation de travail/Différents intervenants de l’Industrie de la construction]]
+- [[03_Gestion_ChantierRBQ/Estimation des coûts et soumissions/Addendas]]
+- [[03_Gestion_ChantierRBQ/Estimation des coûts et soumissions/Documents d’appel d’offres]]
+- [[03_Gestion_ChantierRBQ/Estimation des coûts et soumissions/Processus d’appel d’offres]]
+- [[03_Gestion_ChantierRBQ/Gestion de l'avant-projet/Gestion de projets]]
+- [[03_Gestion_ChantierRBQ/Gestion de l'exécution des travaux/Ancien réservoir de mazout]]
+- [[03_Gestion_ChantierRBQ/Gestion de l'exécution des travaux/Calendrier de réalisation]]
+- [[03_Gestion_ChantierRBQ/Gestion de l'exécution des travaux/Inspection des travaux]]
+- [[03_Gestion_ChantierRBQ/Gestion de la fin des travaux/Clôture du projet]]
+- [[03_Gestion_ChantierRBQ/Lecture et interprétation des plans et devis/Comprendre la structure d’un devis à 16 divisions]]
+- [[03_Gestion_ChantierRBQ/Lecture et interprétation des plans et devis/Expliquer le rôle et l’importance des plans et des devis dans un projet de construction]]
+- [[03_Gestion_ChantierRBQ/Lecture et interprétation des plans et devis/Reconnaître les projets où les services de professionnels sont requis]]
+- [[03_Gestion_ChantierRBQ/Lecture et interprétation des plans et devis/Repérer et interpréter les bordeaux (tableaux)]]
+- [[03_Gestion_ChantierRBQ/Lecture et interprétation des plans et devis/Repérer et interpréter les notes générales et les notes spécifiques au plan]]
+- [[03_Gestion_ChantierRBQ/Législation et règlementation/Droit au Québec et au Canada]]
+- [[03_Gestion_ChantierRBQ/Législation et règlementation/La classification d’un bâtiment]]
+- [[03_Gestion_ChantierRBQ/Législation et règlementation/Le Code civil du Québec]]
+- [[03_Gestion_ChantierRBQ/Législation et règlementation/Le plan de garantie des bâtiments résidentiels neufs]]
+- [[03_Gestion_ChantierRBQ/Législation et règlementation/Les différentes parties du Code de construction du Québec]]
+- [[03_Gestion_ChantierRBQ/Législation et règlementation/Lois, codes & règlements liés au domaine de la construction du Québec]]
+- [[03_Gestion_ChantierRBQ/Mobilisation des ressources/Documents & autorisations]]
+- [[04_Securite_TravauxRBQ/🦺 GESTION DE LA PRÉVENTION/Module 11 - Connaître le rôle des différents intervenants à l'égard de la santé et de la sécurité/Distinguer le rôle des différents intervenants responsables de la santé et de la sécurité sur un chantier]]
+- [[04_Securite_TravauxRBQ/🦺 GESTION DE LA PRÉVENTION/Module 12 - Mettre en œuvre un programme de prévention/Déterminer les critères d’élaboration d’un programme de prévention]]
+- [[04_Securite_TravauxRBQ/🦺 GESTION DE LA PRÉVENTION/Module 2 - Connaître la législation et la réglementation encadrant la prévention/Comprendre les dispositions pénales relatives à la Loi sur la santé et la sécurité au travail (LSST)]]
+- [[04_Securite_TravauxRBQ/🦺 GESTION DE LA PRÉVENTION/Module 2 - Connaître la législation et la réglementation encadrant la prévention/Comprendre l’obligation de la personne qui supervise un travail]]
+- [[04_Securite_TravauxRBQ/🦺 GESTION DE LA PRÉVENTION/Module 2 - Connaître la législation et la réglementation encadrant la prévention/Découvrir les exigences du Code de sécurité pour les travaux de construction]]
+- [[04_Securite_TravauxRBQ/🦺 GESTION DE LA PRÉVENTION/Module 2 - Connaître la législation et la réglementation encadrant la prévention/Déterminer les produits dangereux]]
+- [[04_Securite_TravauxRBQ/🦺 GESTION DE LA PRÉVENTION/Module 2 - Connaître la législation et la réglementation encadrant la prévention/Identifier les responsabilités générales du maître d’œuvre]]
+- [[04_Securite_TravauxRBQ/🦺 GESTION DE LA PRÉVENTION/Module 6 - Surveiller le chantier de construction/Utiliser de façon conforme et efficace les équipements de protection individuelle (ÉPI)]]
+- [[04_Securite_TravauxRBQ/🦺 GESTION DE LA PRÉVENTION/Module 9 - Coordonner les travaux sur le chantier de construction en tenant compte de la santé et de la sécurité/Coordonner les travaux, notamment ceux jugés à risque élevé]]
+- [[05_Exécution des travaux de construction/⚖️ Réglementations complémentaires (1.1.1, 1.1.2, 1.2 & 1.3)/Comprendre l’importance des règlements municipaux de construction]]
+- [[05_Exécution des travaux de construction/⚖️ Réglementations complémentaires (1.1.1, 1.1.2, 1.2 & 1.3)/Connaître la Loi sur les ingénieurs]]
+- [[05_Exécution des travaux de construction/⚙️ Excavation, drainage, fondations, transfert des charges & les portées (1.2, 1.3, 1.1.1 & 1.1.2)/Dalle de béton sur sol pour sous-sol]]
+- [[05_Exécution des travaux de construction/⚙️ Excavation, drainage, fondations, transfert des charges & les portées (1.2, 1.3, 1.1.1 & 1.1.2)/Excavation]]
+- [[05_Exécution des travaux de construction/⚙️ Excavation, drainage, fondations, transfert des charges & les portées (1.2, 1.3, 1.1.1 & 1.1.2)/Matériaux incombustible]]
+- [[05_Exécution des travaux de construction/⚙️ Excavation, drainage, fondations, transfert des charges & les portées (1.2, 1.3, 1.1.1 & 1.1.2)/Protection des planchers ou des murs de fondations contre l’humidité]]
+- [[05_Exécution des travaux de construction/⚙️ Excavation, drainage, fondations, transfert des charges & les portées (1.2, 1.3, 1.1.1 & 1.1.2)/Remblais & Tranchées]]
+- [[05_Exécution des travaux de construction/⚙️ Excavation, drainage, fondations, transfert des charges & les portées (1.2, 1.3, 1.1.1 & 1.1.2)/Remblayage]]
+- [[05_Exécution des travaux de construction/⚙️ Excavation, drainage, fondations, transfert des charges & les portées (1.2, 1.3, 1.1.1 & 1.1.2)/Variation volumétriques & dégradations – Contrôle de la qualité]]
+- [[05_Exécution des travaux de construction/⚙️ Excavation, drainage, fondations, transfert des charges & les portées (1.2, 1.3, 1.1.1 & 1.1.2)/État du Sol, Fondations & Semelles]]
+- [[05_Exécution des travaux de construction/✏️ Bâtiment, Code de construction du Québec (1.1.1, 1.1.2, 1.2 & 1.3)/Comprendre la structure générale du Code de construction]]
+- [[05_Exécution des travaux de construction/✏️ Bâtiment, Code de construction du Québec (1.1.1, 1.1.2, 1.2 & 1.3)/Connaître les différentes parties de la division B du volume 2]]
+- [[05_Exécution des travaux de construction/✏️ Bâtiment, Code de construction du Québec (1.1.1, 1.1.2, 1.2 & 1.3)/Connaître les différentes parties des divisions A, B et C du volume 1]]
+- [[05_Exécution des travaux de construction/✏️ Bâtiment, Code de construction du Québec (1.1.1, 1.1.2, 1.2 & 1.3)/Déterminer l’assujettissement d’un bâtiment au Code de construction du Québec]]
+- [[05_Exécution des travaux de construction/🌡️ Chauffage (1.2, 1.3, 1.1.1 & 1.1.2)/Dégagements entre les conduits de distribution d’air chaud et les matériaux combustibles]]
+- [[05_Exécution des travaux de construction/🌡️ Chauffage (1.2, 1.3, 1.1.1 & 1.1.2)/Foyers à feu ouvert préfabriqués]]
+- [[05_Exécution des travaux de construction/🏘️ Classification d'un bâtiment (1.1.2, 1.2 & 1.3)/Classer un bâtiment selon les critères du Code de construction]]
+- [[05_Exécution des travaux de construction/🏘️ Classification d'un bâtiment (1.1.2, 1.2 & 1.3)/Déterminer l’usage d’un bâtiment]]
+- [[05_Exécution des travaux de construction/🏘️ Classification d'un bâtiment (1.1.2, 1.2 & 1.3)/Déterminer si une mezzanine est considérée comme un étage]]
+- [[05_Exécution des travaux de construction/🏘️ Classification d'un bâtiment (1.1.2, 1.2 & 1.3)/Reconnaître les bâtiments de grande hauteur (1.3)]]
+- [[05_Exécution des travaux de construction/🏠 Loi sur le bâtiment et ses règlements (1.1.1, 1.1.2, 1.2 & 1.3)/Connaître le Code de construction de la Loi sur le bâtiment]]
+- [[05_Exécution des travaux de construction/🏠 Loi sur le bâtiment et ses règlements (1.1.1, 1.1.2, 1.2 & 1.3)/Connaître le Code de sécurité de la Loi sur le bâtiment]]
+- [[05_Exécution des travaux de construction/🏠 Loi sur le bâtiment et ses règlements (1.1.1, 1.1.2, 1.2 & 1.3)/Connaître le Règlement sur la qualification professionnelle des entrepreneurs et des constructeurs-propriétaires]]
+- [[05_Exécution des travaux de construction/🏠 Loi sur le bâtiment et ses règlements (1.1.1, 1.1.2, 1.2 & 1.3)/Connaître le Règlement sur les installations sous pression]]
+- [[05_Exécution des travaux de construction/🏠 Loi sur le bâtiment et ses règlements (1.1.1, 1.1.2, 1.2 & 1.3)/Distinguer les codes de construction]]
+- [[05_Exécution des travaux de construction/🏠 Loi sur le bâtiment et ses règlements (1.1.1, 1.1.2, 1.2 & 1.3)/Expliquer le rôle, les responsabilités et les pouvoirs de la RBQ]]
+- [[05_Exécution des travaux de construction/🏠 Loi sur le bâtiment et ses règlements (1.1.1, 1.1.2, 1.2 & 1.3)/Se référer à la Loi sur le bâtiment]]
+- [[05_Exécution des travaux de construction/🏢 Enveloppe du bâtiment (1.2, 1.3, 1.1.1 & 1.1.2)/Insonorisation & Bruits d’impacts]]
+- [[05_Exécution des travaux de construction/🏢 Enveloppe du bâtiment (1.2, 1.3, 1.1.1 & 1.1.2)/Installation adéquate d’un revêtement extérieur de mur de briques]]
+- [[05_Exécution des travaux de construction/🏢 Enveloppe du bâtiment (1.2, 1.3, 1.1.1 & 1.1.2)/Les bruits aériens]]
+- [[05_Exécution des travaux de construction/🏢 Enveloppe du bâtiment (1.2, 1.3, 1.1.1 & 1.1.2)/Les principes d’Insonorisation d’un bâtiment]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Calculer le RSI]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Description du Facteur R]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Isolation thermique]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Isolation]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Loi et règlements sur l’économie de l’énergie dans le bâtiment]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Membrane multicouche conventionnelle pour toits plats]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Notion de « pont thermique »]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Pare-air]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Pare-vapeur]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Pont thermique]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Solins & Étanchéité à l’eau]]
+- [[05_Exécution des travaux de construction/💡 Efficacité énergétique (1.2, 1.3, 1.1.1 & 1.1.2)/Étanchéité à l’air]]
+- [[05_Exécution des travaux de construction/🔥 Suite - Protection contre l'incendie dans les Bâtiments (1.2, 1.3 & 1.1.2)/Distance limitative & Séparation spatiale]]
+- [[05_Exécution des travaux de construction/🔥 Suite - Protection contre l'incendie dans les Bâtiments (1.2, 1.3 & 1.1.2)/Exigences applicables à « l’Éclairage » et à la « Signalisation » des Moyens d’évacuation]]
+- [[05_Exécution des travaux de construction/🔥 Suite - Protection contre l'incendie dans les Bâtiments (1.2, 1.3 & 1.1.2)/Exigences relatives aux tentes & structures gonflables]]
+- [[05_Exécution des travaux de construction/🔥 Suite - Protection contre l'incendie dans les Bâtiments (1.2, 1.3 & 1.1.2)/Fenêtres comme moyen d’issue]]
+- [[05_Exécution des travaux de construction/🔥 Suite - Protection contre l'incendie dans les Bâtiments (1.2, 1.3 & 1.1.2)/Issue, Accès à l’issue, Moyen d’évacuation]]
+- [[05_Exécution des travaux de construction/🔥 Suite - Protection contre l'incendie dans les Bâtiments (1.2, 1.3 & 1.1.2)/Protection des issues]]
+- [[05_Exécution des travaux de construction/🔥 Suite - Protection contre l'incendie dans les Bâtiments (1.2, 1.3 & 1.1.2)/Sécurité incendie des installations mécaniques]]
+- [[05_Exécution des travaux de construction/🚧 Chantier (1.2, 1.3, 1.1.1 & 1.1.2)/Intervenants, rôles & responsabilités]]
+- [[05_Exécution des travaux de construction/🚧 Chantier (1.2, 1.3, 1.1.1 & 1.1.2)/Responsabilité de l’entrepreneur quant à l’utilisation de plans et devis]]
+- [[05_Exécution des travaux de construction/🚪 Résistance structural & conception (1.2, 1.3, 1.1.1 & 1.1.2)/Conception des aires & des espaces]]
+- [[05_Exécution des travaux de construction/🚪 Résistance structural & conception (1.2, 1.3, 1.1.1 & 1.1.2)/Escaliers]]
+- [[05_Exécution des travaux de construction/🚪 Résistance structural & conception (1.2, 1.3, 1.1.1 & 1.1.2)/Gérer l’exécution des travaux d’électricité et de plomberie]]
+- [[05_Exécution des travaux de construction/🚪 Résistance structural & conception (1.2, 1.3, 1.1.1 & 1.1.2)/Installation de dispositif de fermeture automatique des portes]]
+- [[05_Exécution des travaux de construction/🚪 Résistance structural & conception (1.2, 1.3, 1.1.1 & 1.1.2)/Paramètres de sécurité s’appliquant à la conception & la construction des mains courantes]]
+- [[05_Exécution des travaux de construction/🚪 Résistance structural & conception (1.2, 1.3, 1.1.1 & 1.1.2)/Portée maximale de la solive de plancher permise par le code]]
+- [[05_Exécution des travaux de construction/🚪 Résistance structural & conception (1.2, 1.3, 1.1.1 & 1.1.2)/Portées des linteaux]]
+- [[05_Exécution des travaux de construction/🚪 Résistance structural & conception (1.2, 1.3, 1.1.1 & 1.1.2)/Protection des planchers ou des murs de fondation contre l’infiltration de gaz souterrains]]
+- [[05_Exécution des travaux de construction/🚪 Résistance structural & conception (1.2, 1.3, 1.1.1 & 1.1.2)/Éclairage résidentiel]]
+- [[05_Exécution des travaux de construction/🛡️ Règlement sur le plan de garantie des bâtiments résidentiels neufs (1.1.1, 1.1.2, 1.2 & 1.3)/Expliquer les limites, les inclusions et les exclusions de la garantie (1.1.1, 1.1.2, 1.2 & 1.3)]]
+- [[05_Exécution des travaux de construction/🧯 Protection contre l'incendie dans les bâtiments (1.2, 1.3, 1.1.1 & 1.1.2)/Avertisseurs de fumée]]
+- [[05_Exécution des travaux de construction/🧯 Protection contre l'incendie dans les bâtiments (1.2, 1.3, 1.1.1 & 1.1.2)/Degré de résistance au feu & Indice de propagation de la flamme]]
+- [[05_Exécution des travaux de construction/🧯 Protection contre l'incendie dans les bâtiments (1.2, 1.3, 1.1.1 & 1.1.2)/Exigences relatives à l’électricité]]
+- [[05_Exécution des travaux de construction/🧯 Protection contre l'incendie dans les bâtiments (1.2, 1.3, 1.1.1 & 1.1.2)/Mur coupe-feu, Séparation coupe-feu, Dispositif d’obturation & Registre coupe-feu]]
+- [[05_Exécution des travaux de construction/🧯 Protection contre l'incendie dans les bâtiments (1.2, 1.3, 1.1.1 & 1.1.2)/Norme NFPA-80-2007-Fire Doors and other opening protection]]
+- [[05_Exécution des travaux de construction/🧯 Protection contre l'incendie dans les bâtiments (1.2, 1.3, 1.1.1 & 1.1.2)/Normes applicables aux équipements pénétrants une séparation coupe-feu]]
+- [[05_Exécution des travaux de construction/🧱 Résistance structural & conception (1.2, 1.3 & 1.1.2)/Comportement structural d’une charpente à ossature de bois]]
+- [[05_Exécution des travaux de construction/🧱 Résistance structural & conception (1.2, 1.3 & 1.1.2)/Construction de garages & d’abris automobiles]]
+- [[05_Exécution des travaux de construction/🧱 Résistance structural & conception (1.2, 1.3 & 1.1.2)/Garage attenant]]
+- [[05_Exécution des travaux de construction/🧱 Résistance structural & conception (1.2, 1.3 & 1.1.2)/Parcours sans obstacles]]
+- [[05_Exécution des travaux de construction/🧱 Résistance structural & conception (1.2, 1.3 & 1.1.2)/Qualité et utilisation appropriée du bois de charpente]]
+- [[05_Exécution des travaux de construction/🧱 Résistance structural & conception (1.2, 1.3 & 1.1.2)/Règles applicables aux trous et entailles dans les éléments de charpente]]
+- [[05_Exécution des travaux de construction/🪚 Matériaux utilisés (1.2, 1.3, 1.1.1 & 1.1.2)/Travaux d’ossature]]
+- [[05_Exécution des travaux de construction/🪚 Matériaux utilisés (1.2, 1.3, 1.1.1 & 1.1.2)/Utilisation des isolants en Mousse de Plastique]]
+- [[05_Exécution des travaux de construction/🪜 Supplément - Protection contre l'incendie (1.3 & 1.1.2)/Accessibilité du bâtiment – Appareil élévateur pour personnes]]
+- [[05_Exécution des travaux de construction/🪜 Supplément - Protection contre l'incendie (1.3 & 1.1.2)/Les exigences de salubrité]]
+- [[05_Exécution des travaux de construction/🪜 Supplément - Protection contre l'incendie (1.3 & 1.1.2)/Toilettes adaptées pour un accès sans obstacles]]
+- [[05_Exécution des travaux de construction/🪟 Ventilation & conditionnement de l'air (1.2, 1.3, 1.1.1 & 1.1.2)/Conduits d’extraction]]
+- [[05_Exécution des travaux de construction/🪟 Ventilation & conditionnement de l'air (1.2, 1.3, 1.1.1 & 1.1.2)/Exigences relatives à la Ventilation, au Chauffage et au Conditionnement d’air]]
+- [[05_Exécution des travaux de construction/🪟 Ventilation & conditionnement de l'air (1.2, 1.3, 1.1.1 & 1.1.2)/Ventilation & Vide sous toit]]
+- [[07_Recueil Juridique/Données non structurées/Table des matières]]
+- [[07_Recueil Juridique/Données non structurées/Texte complet du Manuel]]
+- [[07_Recueil Juridique/Matière du Recueil Juridique/1. CONTRAT/chapitre 1]]
+- [[07_Recueil Juridique/Matière du Recueil Juridique/12. QUESTION DU JOUR/Chapitre 12_complet]]
+- [[07_Recueil Juridique/Matière du Recueil Juridique/5. SOUMISSIONS, BSDQ ET APPELS D’OFFRES/chapitre 5]]
+- [[07_Recueil Juridique/Matière du Recueil Juridique/9. LOI SUR LES MAÎTRES ÉLECTRICIENS ET SES RÈGLEMENTS/chapitre 9]]
+- [[07_Recueil Juridique/Résumé Avant de - Si/Avant de démarrer]]
+- [[07_Recueil Juridique/Résumé Avant de - Si/Avant de soumissionner]]
+- [[07_Recueil Juridique/Résumé Avant de - Si/Si un problème survient]]
+
+## Termes associés (forte co-occurrence)
+
+- [[_terms/soumissionnaire|soumissionnaire]] (score=0.835)
+- [[_terms/bsdq|BSDQ]] (score=0.835)
+- [[_terms/degagement|dégagement]] (score=0.835)
+- [[_terms/baies|baies]] (score=0.835)
+- [[_terms/sous-section|sous-section]] (score=0.835)
+- [[_terms/cables|câbles]] (score=0.835)
+- [[_terms/paroi|paroi]] (score=0.835)
+- [[_terms/solives|solives]] (score=0.835)
+- [[_terms/l-isolant|l'isolant]] (score=0.835)
+- [[_terms/corridor|corridor]] (score=0.835)
+- [[_terms/rsi|RSI]] (score=0.835)
+- [[_terms/d-issue|d'issue]] (score=0.835)
+
+> [!tip] Dans Quartz, le Graph View sur cette page donnera un graphe cliquable (terme ↔ fichiers ↔ termes).
